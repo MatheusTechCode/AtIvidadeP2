@@ -10,7 +10,7 @@ public class ApplicationDbContext : IdentityDbContext
     {
     }
 
-    public DbSet<AtividadePII.Models.Produto> Produto { get; set; } = default!;
+    public DbSet<AtividadePII.Models.Livro> Livros { get; set; } = default!;
 }
 
 
